@@ -1,0 +1,16 @@
+Shortest path from Akka to Jenin using Dijkstra's algorithm:
+Path: Akka -> (33 km) -> Nazareth -> (38 km) -> Jenin
+Total Distance: 71 km
+
+Shortest path from Akka to Jenin using BFS algorithm:
+Path: Akka -> (74 km) -> Jenin
+Total Distance: 74 km		Total Cost: 1
+======================================================
+Shortest path from Akka to Tulkarem using Dijkstra's algorithm:
+Path: Akka -> (35 km) -> Haifa -> (57 km) -> Tulkarem
+Total Distance: 92 km
+
+Shortest path from Akka to Tulkarem using BFS algorithm:
+Path: Akka -> (35 km) -> Haifa -> (57 km) -> Tulkarem
+Total Distance: 92 km		Total Cost: 2
+======================================================
